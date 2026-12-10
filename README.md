@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>SLOT TIME TABLE - ABIRAM (26018365)</title>
+    <title>SLOT TIME TABLE </title>
     <style>
         table {
             border-collapse: collapse;
